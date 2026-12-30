@@ -1,0 +1,1 @@
+# SWYNEX-Map-current-process
