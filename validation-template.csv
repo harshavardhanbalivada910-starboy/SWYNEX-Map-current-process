@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 160 records load cleanly across 4 vaild stages and 3 teams with elapsed_hours>0.,160 records parsed cleanly; pivot table stages counts sum to 160 (36+38+46+40).,Pass ,TO1_normal_input.png
+T02,Missing or empty input,blank stages field is detected and flagged without silently replacing values.,Synthetic row ORDER-TEST-01 with blank stage triggered FLAGGED: missing stage alert.,Pass ,TO2_missing_input.png
+T03,Constraint violation,Negative elapsed_hours(<0) is rejected/flagged as invaild input .   ,Synthetic row ORDER-TEST-02 with elapsed_hours =-5  triggered FLAGGED: Negative hours Violation alert.,Pass ,TO3_constraint_violantion.png
