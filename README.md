@@ -35,4 +35,4 @@ This project maps the current (**As-Is**) order fulfillment workflow for a simul
 * **No Stage-to-Stage Timestamps:** Because individual start and end timestamps are absent, exact queue wait times during team-to-team handoffs cannot be isolated.
 * **No Root-Cause Granularity:** The `exception` column categorizes issues broadly (`missing detail`, `delayed`) without capturing underlying reasons (e.g., carrier delay vs. incomplete customer address).
 * **Synthetic Sample Size:** Analysis is based on 160 fictional records and requires production event logs before implementing automation or SLA changes.
-*
+*This is final report
